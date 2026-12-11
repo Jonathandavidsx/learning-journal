@@ -4,11 +4,11 @@ Learning Full Stack Development and AI Automation Engineering from zero.
 
 ## Goal
 
-Build job-ready skills in full-stack development and AI automation, and win a remote contract with a US, Australian or European company
+Capable Skills in the Job Market skills including Full Stack Development and AI Automation Engineer, win a remote contract with a US / Australian / European Company
 
 ## Why
 
-I come from business and logistics: I run a seafood export company and working in Go To Market logistics & Warehouse where managing warehouse stocks FMCG Aqua Water. I want to build and automate all software for effective and efficiency lean operations and trading.
+I come from business and logistics: I run a seafood export company and work in go-to-market logistics and warehousing, managing FMCG stock for AQUA. I want to build software that makes operations and trading lean and efficient.
 
 ## Roadmap
 
@@ -31,3 +31,5 @@ VS Code · Git · GitHub · Node.js · Chrome DevTools
 - 2026-12-01 — Lesson 2: DNS, HTTP, status codes. First API calls with fetch.
 - 2026-12-03 — Fixed a Content Security Policy error. Quiz 6/7.
 - 2026-12-07 — Lesson 3: installed VS Code and Git. Created this repo.
+
+2026-12-11 - Pushed my first repo to GitHub.
