@@ -32,4 +32,4 @@ VS Code · Git · GitHub · Node.js · Chrome DevTools
 - 2026-12-03 — Fixed a Content Security Policy error. Quiz 6/7.
 - 2026-12-07 — Lesson 3: installed VS Code and Git. Created this repo.
 
-2026-12-11 - Pushed my first repo to GitHub.
+- 2026-12-11 - Pushed my first repo to GitHub. Learned git diff and Vim (Esc-> :q!).
