@@ -4,7 +4,7 @@ Learning Full Stack Development and AI Automation Engineering from zero.
 
 ## Goal
 
-Capable Skills in the Job Market skills including Full Stack Development and AI Automation Engineer, win a remote contract with a US / Australian / European Company
+- Build job-ready skills in full-stack development and AI automation, and win a remote contract with a US, Australian or European company
 
 ## Why
 
